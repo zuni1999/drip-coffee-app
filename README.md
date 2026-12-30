@@ -4,6 +4,8 @@ An animated coffee ordering app for phones: onboarding, home, menu, basket, chec
 
 [![Drip app](media/drip-cover.jpg)](media/drip-app-portfolio.mp4)
 
+**[Open the live app](https://zuni1999.github.io/drip-coffee-app/)**
+
 [Watch the 52 second video](media/drip-app-portfolio.mp4)
 
 ## Run it
